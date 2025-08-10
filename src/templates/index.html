@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>《华阳县志》嘉庆版</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>《华阳县志》嘉庆版</h1>
+        </header>
+
+        <div class="main-content">
+            <aside class="sidebar">
+                <h2>章节导航</h2>
+                <ul class="chapter-list">
+                    {% for chapter in chapters %}
+                    <li><a href="#chapter{{ chapter.id }}" class="{% if loop.first %}active{% endif %}">{{ chapter.title }}</a></li>
+                    {% endfor %}
+                </ul>
+            </aside>
+
+            <main class="content">
+                {% for chapter in chapters %}
+                <div id="chapter{{ chapter.id }}" class="chapter-section">
+                    <h2>{{ chapter.title }}</h2>
+                    
+                    <div class="tabs">
+                        <button class="tab-button active" data-tab="original">原文</button>
+                        <button class="tab-button" data-tab="translation">译文</button>
+                        <button class="tab-button" data-tab="notes">注释</button>
+                    </div>
+
+                    <div id="original" class="tab-content active original">
+                        <div class="rich-text-content">{{ chapter.original|safe }}</div>
+                    </div>
+
+                    <div id="translation" class="tab-content translation">
+                        <div class="rich-text-content">{{ chapter.translation|safe }}</div>
+                    </div>
+
+                    <div id="notes" class="tab-content notes">
+                        <div class="rich-text-content">{{ chapter.notes|safe }}</div>
+                    </div>
+                </div>
+                {% endfor %}
+            </main>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

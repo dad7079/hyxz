@@ -1,0 +1,375 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "SimSun", "宋体", serif;
+    background-color: #f5f1e6;
+    color: #333;
+    line-height: 1.6;
+    background-image: url('data:image/svg+xml;utf8,<svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z" fill="%23d2cbb8" fill-opacity="0.4" fill-rule="evenodd"/></svg>');
+}
+
+/* 容器样式 */
+.container, .login-container, .admin-container, .edit-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* 标题样式 */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 20px 0;
+    border-bottom: 2px solid #8b4513;
+}
+
+h1, h2, h3 {
+    color: #8b4513;
+    font-family: "STZhongsong", "华文中宋", serif;
+}
+
+h1 {
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 1.4rem;
+}
+
+/* 主内容区样式 */
+.main-content {
+    display: flex;
+    gap: 30px;
+}
+
+/* 侧边导航样式 */
+.sidebar {
+    width: 250px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border: 1px solid #d2b48c;
+    border-radius: 5px;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    height: fit-content;
+}
+
+.sidebar h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #d2b48c;
+    padding-bottom: 10px;
+}
+
+.chapter-list {
+    list-style-type: none;
+}
+
+.chapter-list li {
+    margin-bottom: 10px;
+}
+
+.chapter-list a {
+    text-decoration: none;
+    color: #333;
+    display: block;
+    padding: 8px 10px;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+.chapter-list a:hover,
+.chapter-list a.active {
+    background-color: #d2b48c;
+    color: #fff;
+}
+
+/* 内容区域样式 */
+.content {
+    flex: 1;
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 1px solid #d2b48c;
+    border-radius: 5px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.chapter-section {
+    margin-bottom: 40px;
+}
+
+/* 选项卡样式 */
+.tabs {
+    display: flex;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #d2b48c;
+}
+
+.tab-button {
+    padding: 10px 20px;
+    background-color: #f5f1e6;
+    border: 1px solid #d2b48c;
+    border-bottom: none;
+    border-radius: 5px 5px 0 0;
+    margin-right: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: "SimSun", "宋体", serif;
+}
+
+.tab-button.active {
+    background-color: #fff;
+    color: #8b4513;
+    font-weight: bold;
+}
+
+/* 文本内容样式 */
+.tab-content {
+    display: none;
+    padding: 15px;
+    line-height: 2;
+    font-size: 1.1rem;
+}
+
+/* 富文本内容样式 */
+.rich-text-content {
+    font-family: "SimSun", "宋体", serif;
+}
+
+.rich-text-content p {
+    margin-bottom: 1em;
+    text-indent: 2em;
+}
+
+.rich-text-content strong {
+    font-weight: bold;
+    color: #8b4513;
+}
+
+.rich-text-content em {
+    font-style: italic;
+}
+
+.rich-text-content u {
+    text-decoration: underline;
+}
+
+.rich-text-content h1, 
+.rich-text-content h2, 
+.rich-text-content h3 {
+    color: #8b4513;
+    margin: 1em 0;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.original text {
+    text-indent: 2em;
+    margin-bottom: 1em;
+}
+
+.translation text {
+    text-indent: 2em;
+    margin-bottom: 1em;
+}
+
+.notes text {
+    margin-bottom: 1em;
+}
+
+.notes strong {
+    color: #8b4513;
+}
+
+/* 登录表单样式 */
+.login-form {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 5px;
+    width: 400px;
+    margin: 50px auto;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d2b48c;
+    border-radius: 4px;
+    font-family: "SimSun", "宋体", serif;
+    font-size: 1rem;
+}
+
+.form-group textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.form-buttons {
+    text-align: right;
+    margin-top: 30px;
+}
+
+/* 按钮样式 */
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: "SimSun", "宋体", serif;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #8b4513;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #6d340f;
+}
+
+.btn-cancel {
+    background-color: #d2b48c;
+    color: #333;
+    margin-left: 10px;
+}
+
+.btn-cancel:hover {
+    background-color: #b89a7a;
+}
+
+.btn-edit {
+    background-color: #4a7c59;
+    color: #fff;
+    margin-right: 10px;
+}
+
+.btn-edit:hover {
+    background-color: #3a6146;
+}
+
+.btn-delete {
+    background-color: #8b0000;
+    color: #fff;
+}
+
+.btn-delete:hover {
+    background-color: #6b0000;
+}
+
+/* 管理后台样式 */
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #8b4513;
+}
+
+.logout-btn {
+    color: #8b4513;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.logout-btn:hover {
+    text-decoration: underline;
+}
+
+.admin-actions {
+    margin-bottom: 30px;
+}
+
+.chapters-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.chapter-item {
+    background-color: #fff;
+    border: 1px solid #d2b48c;
+    border-radius: 5px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.chapter-actions {
+    margin-top: 15px;
+    display: flex;
+}
+
+/* 模态框样式 */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 5px;
+    width: 600px;
+    max-width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .main-content {
+        flex-direction: column;
+    }
+    
+    .sidebar {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    
+    .login-form {
+        width: 90%;
+    }
+}
